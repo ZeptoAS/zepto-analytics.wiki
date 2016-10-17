@@ -6,11 +6,11 @@ The core application has so far got the following features:
 * Login screen
 * Dashboard
 * Settings
-*_What needs to be done: Add user functionality, add "create dashboard" functionality, expand settings, connect to database?_
+*What needs to be done: Add user functionality, add "create dashboard" functionality, expand settings, connect to database?
 
 The following add-on modules have been created:
 * Engine - Collects and displays data from Zepto Sensors
 * Weather - Collects and displays data from forecastio
-_* What needs to be done: Expand Engine and Weather_
+* What needs to be done: Expand Engine and Weather
 
 
