@@ -6,7 +6,7 @@ The core application has so far got the following features:
 * Login screen
 * Dashboard
 * Settings
-*What needs to be done: Add user functionality, add "create dashboard" functionality, expand settings, connect to database?
+* What needs to be done: Add user functionality, add "create dashboard" functionality, expand settings, connect to database?
 
 The following add-on modules have been created:
 * Engine - Collects and displays data from Zepto Sensors
